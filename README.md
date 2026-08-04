@@ -94,7 +94,7 @@ All processed images and classification results should be visually inspected bef
 
 Please cite the associated publication when using or adapting this workflow:
 
-Lee JH et al. *DGIST: A Standardized Image-Based Spatial Quantification Workflow for the Dentate Gyrus.*
+Lee JH et al. *DGIST: A Standardized Image-Based Spatial Quantification Workflow for Neurogenesis in the Dentate Gyrus*
 
 Further methodological details and validation results are described in the associated manuscript.
 
